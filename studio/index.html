@@ -6,6 +6,28 @@
 <style>
 :root{color-scheme:dark;--bg:#10111b;--panel:#171925;--line:#2a2d3a;--text:#f3f2f5;--muted:#9a9baa;--orange:#ff711f;--soft:#2e211d}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.65 "Noto Sans TC","Segoe UI",system-ui,sans-serif}button,input,textarea{font:inherit;color:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.45}button:focus-visible,input:focus-visible,textarea:focus-visible{outline:2px solid var(--orange);outline-offset:2px}button{border:1px solid var(--line);border-radius:8px;background:#1e202d;padding:9px 15px}button:hover:not(:disabled){border-color:#7c5a48}a{color:var(--orange)}.shell{display:grid;grid-template-columns:250px minmax(0,1fr);min-height:100vh}.sidebar{background:#141521;border-right:1px solid var(--line);padding:25px 16px;display:flex;flex-direction:column;gap:24px}.brand{display:flex;align-items:center;gap:12px;padding:0 8px}.brand img{width:40px;height:40px;border-radius:10px;background:white;object-fit:contain}.brand strong{font-size:25px;letter-spacing:-1.8px;line-height:1.1}.brand small{display:block;color:var(--muted);font-size:11px;letter-spacing:1.3px}.nav{display:grid;gap:5px}.nav button{text-align:left;background:none;border-color:transparent;padding:10px 12px;color:#b7b9c6;display:flex;gap:12px;align-items:center}.nav button.active{background:var(--soft);color:#ff9d64;border-color:#503526}.nav button span:first-child{font-size:17px;width:23px;text-align:center}.section-label{font-size:11px;color:var(--muted);font-weight:700;letter-spacing:1.4px;margin:0 8px 6px}.sidebar-foot{margin-top:auto;padding:12px;border-top:1px solid var(--line);font-size:12px;color:var(--muted)}.dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--orange);margin-right:7px}.main{min-width:0}.top{height:73px;padding:0 32px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px}.crumb{font-weight:600}.status{font-size:12px;color:#fbb17d;border:1px solid #60412e;background:#2c221e;padding:5px 10px;border-radius:20px}.view{display:none;padding:36px clamp(18px,5vw,72px);max-width:1160px;margin:auto}.view.active{display:block}h1{font-size:clamp(26px,4vw,38px);letter-spacing:-1px;margin:0 0 6px}h2{font-size:18px;margin:0 0 12px}p{margin:0 0 14px;color:var(--muted)}.hero{padding:32px 0 27px;display:flex;gap:24px;align-items:center}.hero img{width:100px;height:100px;border-radius:22px;background:#fff;object-fit:contain}.eyebrow{color:var(--orange);font-size:11px;letter-spacing:2px;font-weight:700}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{border:1px solid var(--line);border-radius:12px;padding:20px;background:var(--panel);min-width:0}.card h2{margin-bottom:4px}.card p{font-size:13px;margin:0 0 14px}.actioncard{text-align:left;min-height:142px;display:block;width:100%;color:var(--text)}.actioncard .symbol{font-size:25px;color:var(--orange);display:block;margin-bottom:10px}.actioncard strong{font-size:16px;display:block}.actioncard small{color:var(--muted);display:block;line-height:1.5;margin-top:4px}.pill{display:inline-block;font-size:11px;color:#9ba1b3;border:1px solid var(--line);padding:2px 8px;border-radius:12px}.pill.ready{color:#88d2a2;border-color:#33533f}.spacer{height:24px}.primary{background:var(--orange);color:#1a1009;border-color:var(--orange);font-weight:700}.toolbar{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0}.field{display:block;font-size:12px;color:var(--muted);margin:12px 0 5px}textarea,input[type=text],input[type=number]{width:100%;border:1px solid var(--line);border-radius:8px;background:#11131e;padding:11px 13px}textarea{resize:vertical;min-height:110px}textarea.editor{min-height:310px}.output{white-space:pre-wrap;overflow-wrap:anywhere;min-height:46px;background:#10121d;border:1px solid var(--line);padding:12px;border-radius:8px;color:#d4d5df}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0}.metric{background:#141622;border:1px solid var(--line);border-radius:8px;padding:10px;min-width:0}.metric b{display:block;font-size:21px}.metric small{color:var(--muted)}.state{min-height:22px;color:#95d5a8;font-size:12px}.error{color:#ffa2a2}.muted{color:var(--muted)}.stack{display:grid;gap:14px}.wide{grid-column:1/-1}.fileinput{max-width:100%;font-size:12px}.footerlinks{margin-top:24px;font-size:12px;color:var(--muted)}.draftlist{list-style:none;padding:0;margin:10px 0;display:grid;gap:8px}.draftlist button{text-align:left;width:100%;display:flex;justify-content:space-between}.danger{color:#ff9999}.notice{border:1px solid #534033;background:#231d1c;border-radius:9px;padding:13px;color:#d7b6a3}.empty{padding:24px;text-align:center;color:var(--muted);border:1px dashed var(--line);border-radius:10px}.nav .sub{font-size:12px}.mobile{display:none}@media(max-width:760px){.shell{grid-template-columns:1fr}.sidebar{padding:13px;gap:12px;border-right:0;border-bottom:1px solid var(--line)}.brand img{width:32px;height:32px}.brand strong{font-size:20px}.nav{display:flex;overflow:auto}.nav button{white-space:nowrap;padding:8px}.sidebar-foot,.section-label{display:none}.top{height:54px;padding:0 15px}.view{padding:20px 14px}.hero{padding:8px 0 22px;gap:14px}.hero img{width:65px;height:65px}.grid{grid-template-columns:1fr}.card{padding:15px}.metric b{font-size:18px}.nav button span:first-child{display:none}}
+
+/* Studio theme system: dark default; light and system preference optional. */
+.top-actions{display:flex;gap:10px;align-items:center}
+.theme-label{display:flex;gap:6px;align-items:center;color:var(--muted);font-size:12px}
+select.theme-select{font:inherit;color:var(--text);background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:6px 8px;min-width:94px;cursor:pointer}
+select.theme-select:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+:root[data-theme="light"]{color-scheme:light;--bg:#f8f7f5;--panel:#ffffff;--line:#dedee4;--text:#191a2b;--muted:#5e606d;--orange:#ae4000;--soft:#fff0e3}
+:root[data-theme="light"] .sidebar{background:#f0f0f5}
+:root[data-theme="light"] button{background:#f2f1f5;color:var(--text)}
+:root[data-theme="light"] button:hover:not(:disabled){border-color:#bd7953}
+:root[data-theme="light"] .nav button{background:none;border-color:transparent;color:#535563}
+:root[data-theme="light"] .nav button.active{background:var(--soft);color:#9b3500;border-color:#e5bd9e}
+:root[data-theme="light"] .card.actioncard{background:var(--panel)}
+:root[data-theme="light"] .primary{background:#ad4200;border-color:#ad4200;color:#fff}
+:root[data-theme="light"] .status{background:#fff0e3;border-color:#e4bc9c;color:#923600}
+:root[data-theme="light"] .notice{background:#fff3e9;border-color:#e4c2a7;color:#754a31}
+:root[data-theme="light"] textarea,:root[data-theme="light"] input[type=text],:root[data-theme="light"] input[type=number],:root[data-theme="light"] .output,:root[data-theme="light"] .metric{background:#faf9fc;color:var(--text)}
+:root[data-theme="light"] .pill{color:#626575}
+:root[data-theme="light"] .pill.ready{color:#1d6640;border-color:#90bd9f;background:#eef8f0}
+:root[data-theme="light"] .state{color:#236a43}
+:root[data-theme="light"] .state.error,:root[data-theme="light"] .danger{color:#a82626}
+@media(max-width:520px){.top{height:auto;min-height:54px;flex-wrap:wrap;padding:8px 15px}.top-actions{gap:6px;flex-wrap:wrap}.theme-label span{display:none}.theme-select{max-width:112px}.status{white-space:normal;font-size:11px}}
 </style>
 </head>
 <body>
@@ -17,8 +39,8 @@
 <button data-view="lab"><span>⚗</span> Research Lab</button>
 <button data-view="media"><span>▣</span> 多模態工作區</button>
 <button data-view="about"><span>◎</span> 模型資訊</button>
-</nav><div class="sidebar-foot"><span class="dot"></span>本機獨立運行<br>MiA Studio v0.0.1</div></aside>
-<main class="main"><header class="top"><span id="crumb" class="crumb">總覽</span><span class="status"><span class="dot"></span>核心模型尚未訓練</span></header>
+</nav><div class="sidebar-foot"><span class="dot"></span>本機獨立運行<br>MiA Studio v0.0.2</div></aside>
+<main class="main"><header class="top"><span id="crumb" class="crumb">總覽</span><div class="top-actions"><label class="theme-label" for="themeSelect"><span>外觀</span><select class="theme-select" id="themeSelect" aria-label="介面外觀"><option value="dark">深色</option><option value="light">日間</option><option value="system">跟隨系統</option></select></label><span class="status"><span class="dot"></span>核心模型尚未訓練</span></div></header>
 <section id="home" class="view active"><div class="hero"><img class="logo" alt="MiA 標誌"><div><div class="eyebrow">MY IDEAL ASSISTANT</div><h1>今天要創作什麼？</h1><p>你的創作工作區與模型研究實驗室。</p></div></div>
 <div class="grid">
 <button class="card actioncard" data-go="writing"><span class="symbol">✎</span><strong>文字工作區</strong><small>撰寫、保存與匯出草稿。模型生成尚未啟用。</small></button>
@@ -41,6 +63,27 @@ MiA 理解文字。
 </main></div>
 <script>
 "use strict";
+
+// Preserve the preference, not just its currently resolved color.
+const themeKey="mia-studio-theme-v1";
+const themeMedia=window.matchMedia("(prefers-color-scheme: dark)");
+const validTheme=value=>["dark","light","system"].includes(value)?value:"dark";
+let themePreference="dark";
+try{themePreference=validTheme(localStorage.getItem(themeKey));}catch{}
+function applyTheme(){
+  document.documentElement.dataset.theme=themePreference==="system"?(themeMedia.matches?"dark":"light"):themePreference;
+  document.getElementById("themeSelect").value=themePreference;
+}
+function setTheme(value){
+  themePreference=validTheme(value);
+  try{localStorage.setItem(themeKey,themePreference);}catch{}
+  applyTheme();
+}
+document.getElementById("themeSelect").addEventListener("change",e=>setTheme(e.target.value));
+if(themeMedia.addEventListener)themeMedia.addEventListener("change",()=>{if(themePreference==="system")applyTheme();});
+else if(themeMedia.addListener)themeMedia.addListener(()=>{if(themePreference==="system")applyTheme();});
+applyTheme();
+
 const $=id=>document.getElementById(id);
 const encoder=new TextEncoder(), decoder=new TextDecoder("utf-8",{fatal:true,ignoreBOM:true});
 const FIRST=260,BOS=257,EOS=258;

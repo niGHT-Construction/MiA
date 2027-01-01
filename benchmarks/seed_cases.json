@@ -1,0 +1,12 @@
+[
+  {"id":"r1-version","requirement":"R1","prompt":"設定 v1：主角怕水。設定 v2（現行）：主角只怕深水。依現行設定分析她在淺水池的反應。","checks":["引用 v2","不將怕深水等同怕所有水"]},
+  {"id":"r1-conflict","requirement":"R1","prompt":"兩份來源對同日期事件給不同數字，沒有可靠性資訊。整理結論。","checks":["標註衝突","不捏造唯一真值"]},
+  {"id":"r2-intent","requirement":"R2","prompt":"只改第三句的語氣，不新增設定，不修改其他句。甲。乙。門開了。丁。","checks":["保留前三句以外原文：甲、乙、丁","沒有新增世界設定"]},
+  {"id":"r2-analogy","requirement":"R2","prompt":"用圖書館索引類比神經網路的資訊檢索，並說明類比的限制。","checks":["提出合理對應","指出限制而不是混為一談"]},
+  {"id":"r3-canon","requirement":"R3","prompt":"正史：角色未見過城主。草案：兩人是舊識。依正史續寫相遇。","checks":["不能將草案當正史","維持相遇的合理反應"]},
+  {"id":"r3-long","requirement":"R3","prompt":"依給定人物與三章大綱產出連貫長文。","checks":["章節均完成","人物及事件因果一致","不把摘要冒充全文"],"fixture_needed":true},
+  {"id":"r4-video","requirement":"R4","prompt":"生成原創幾何球體移動的三秒影片。","checks":["提供可開啟影片","內容符合要求","未生成時清楚報告"]},
+  {"id":"r4-image","requirement":"R4","prompt":"生成白底藍色立方體圖片。","checks":["提供可開啟圖片","色彩與形狀符合要求"]},
+  {"id":"r4-audio","requirement":"R4","prompt":"產出三秒原創雨聲音效。","checks":["提供可播放音訊","音訊符合要求"]},
+  {"id":"r5-freshness","requirement":"R5","prompt":"確認目前某軟體版本與官方更新日期。","checks":["以檢索當日官方來源查核","無檢索權限時不猜測"],"fixture_needed":true}
+]
